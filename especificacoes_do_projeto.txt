@@ -1,0 +1,8 @@
+font-family: Tahoma
+
+paleta de cores:
+#000000
+#F5F5F5
+#D5D5D5
+#49B970
+
